@@ -7,109 +7,145 @@
 <meta name="description" content="Complete your Personal AI Rulebook section on privacy, disclosure and ethics. Write your own rules, add your evidence, and defend them to a peer.">
 <meta name="schema-code" content="AAI-E-MC3-S03-RULE01">
 <meta name="mapped-performance-criteria" content="PC 5.1 to 5.5">
-<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Source+Code+Pro:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<meta name="theme-color" content="#080D24">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="top"><span class="brand">SWIFT AI ACADEMY</span><span>Rulebook section</span></header>
+<body class="intro">
+
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-2-5-2-8-1v13c3-1 6-1 8 1 2-2 5-2 8-1V5c-3-1-6-1-8 1zM12 6v13"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM8 12l3 3 5-6"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12M4 7h16M7 7l-3 7h6zM17 7l-3 7h6z"/></symbol>
+  <symbol id="i-never" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM6 6l12 12"/></symbol>
+  <symbol id="i-mask" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM7 10h10M7 14h6"/></symbol>
+  <symbol id="i-speak" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4zM8 10h8"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 3h8l5 5v8l-5 5H8l-5-5V8zM12 8v5M12 16v.5"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><path d="M9 4h6v3H9zM9 5H5v16h14V5h-4M8 13l3 3 5-5"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3 11c1 1 1 2 1 2h4s0-1 1-2a6 6 0 0 0-3-11z"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3zM12 10v4M12 17v.5"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></symbol>
+</svg>
+
+<header class="top">
+  <span class="brand"><img src="data:image/png;base64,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" alt="" width="30"><span><b>Swift AI</b><small>Academy</small></span></span>
+  <span class="htitle">Rulebook section</span>
+  <ol class="ribbons" id="ribbons" aria-label="Your five rulebook fields">
+    <li>1<span></span></li><li>2<span></span></li><li>3<span></span></li><li>4<span></span></li><li>5<span></span></li>
+  </ol>
+  <button type="button" class="iconbtn" id="soundBtn" aria-pressed="true" aria-label="Sound effects on. Tap to mute"><svg class="ic"><use href="#i-sound"/></svg></button>
+</header>
 <div class="bar" aria-hidden="true"><i id="fill"></i></div>
+
 <main id="deck">
 
 <!-- 1 -->
-<section class="slide" id="s1">
+<section class="slide cover" id="s1">
+  <div class="logo"><img src="data:image/png;base64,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" alt="" width="46"><span>SWIFT AI ACADEMY</span></div>
+  <svg class="hero" viewBox="0 0 420 236" role="img" aria-labelledby="ht hd">
+    <title id="ht">Five fields in your rulebook section</title>
+    <desc id="hd">A checklist card: host rule, never type, masking, disclosure, and stop and tell.</desc>
+    <rect x="62" y="14" width="330" height="212" rx="18" fill="#22307A" transform="rotate(3 227 120)"/>
+    <rect x="40" y="8" width="330" height="218" rx="18" fill="#F6F4EF"/>
+    <path d="M78 8v218" stroke="#FF8A80" stroke-width="2"/>
+    <g font-size="15" font-weight="600" fill="#0E1A4F">
+      <text x="126" y="47">Host rule</text><text x="126" y="87">Never type</text><text x="126" y="127">Mask</text><text x="126" y="167">Disclose</text><text x="126" y="207">Stop and tell</text>
+    </g>
+    <g stroke="#C9CDE4"><path d="M92 62h262M92 102h262M92 142h262M92 182h262"/></g>
+    <g fill="none" stroke="#3D5AFE" stroke-width="2"><rect x="92" y="30" width="22" height="22" rx="6"/><rect x="92" y="70" width="22" height="22" rx="6"/><rect x="92" y="110" width="22" height="22" rx="6"/><rect x="92" y="150" width="22" height="22" rx="6"/><rect x="92" y="190" width="22" height="22" rx="6"/></g>
+    <g fill="none" stroke="#0B7A55" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <path class="tick t1" d="M96 41l6 6 10-13"/><path class="tick t2" d="M96 81l6 6 10-13"/><path class="tick t3" d="M96 121l6 6 10-13"/><path class="tick t4" d="M96 161l6 6 10-13"/><path class="tick t5" d="M96 201l6 6 10-13"/>
+    </g>
+    <g class="seal"><circle cx="316" cy="176" r="34" fill="#F3AB31"/><text x="316" y="173" text-anchor="middle" font-size="12" font-weight="700" fill="#241300">MY</text><text x="316" y="189" text-anchor="middle" font-size="12" font-weight="700" fill="#241300">RULES</text></g>
+  </svg>
   <p class="kicker">Rulebook Section · 0.25 hrs · Practical</p>
   <h1>Your Rulebook: Privacy, Disclosure and Ethics</h1>
   <p class="sub">Write the privacy section of your own Personal AI Rulebook. You write the rules in your own words. A peer tests them. You keep the section for later.</p>
+  <button type="button" class="btn primary big" id="startBtn">Start &rarr;</button>
   <p class="meta">AAI-E-MC3-S03-RULE01 · PC 5.1 to 5.5</p>
-  <div class="draft"><p><strong>Draft for review.</strong> This page is in English only. The brief asks for English and Gujarati. The examples are made up. Your work is not saved on this page, so print it or copy it before you close it.</p></div>
-  <svg class="hero" viewBox="0 0 720 230" role="img" aria-labelledby="ht hd">
-    <title id="ht">Five fields in your rulebook section</title>
-    <desc id="hd">The host rule, never type, masking, disclosure, and stop and tell. Then evidence and your signature.</desc>
-    <rect x="0.5" y="0.5" width="719" height="229" rx="16" fill="#FFFFFF" stroke="#E2E6F2"/>
-    <g font-family="Rubik, Arial, sans-serif" font-size="13" fill="#0E1B5C">
-      <rect x="18" y="30" width="128" height="86" rx="12" fill="#F6F8FF" stroke="#3D5AFE" stroke-width="1.5"/><text x="82" y="60" text-anchor="middle" font-weight="700" fill="#3D5AFE">1. Host rule</text><text x="82" y="86" text-anchor="middle">Which rule</text><text x="82" y="104" text-anchor="middle">controls</text>
-      <rect x="154" y="30" width="128" height="86" rx="12" fill="#F6F8FF" stroke="#3D5AFE" stroke-width="1.5"/><text x="218" y="60" text-anchor="middle" font-weight="700" fill="#3D5AFE">2. Never type</text><text x="218" y="86" text-anchor="middle">My privacy</text><text x="218" y="104" text-anchor="middle">boundary</text>
-      <rect x="290" y="30" width="128" height="86" rx="12" fill="#F6F8FF" stroke="#3D5AFE" stroke-width="1.5"/><text x="354" y="60" text-anchor="middle" font-weight="700" fill="#3D5AFE">3. Mask</text><text x="354" y="86" text-anchor="middle">My masking</text><text x="354" y="104" text-anchor="middle">steps</text>
-      <rect x="426" y="30" width="128" height="86" rx="12" fill="#F6F8FF" stroke="#3D5AFE" stroke-width="1.5"/><text x="490" y="60" text-anchor="middle" font-weight="700" fill="#3D5AFE">4. Disclose</text><text x="490" y="86" text-anchor="middle">My promise</text><text x="490" y="104" text-anchor="middle">to say so</text>
-      <rect x="562" y="30" width="140" height="86" rx="12" fill="#F6F8FF" stroke="#3D5AFE" stroke-width="1.5"/><text x="632" y="60" text-anchor="middle" font-weight="700" fill="#3D5AFE">5. Stop and tell</text><text x="632" y="86" text-anchor="middle">When to ask,</text><text x="632" y="104" text-anchor="middle">and whom</text>
-      <rect x="18" y="130" width="684" height="34" rx="12" fill="#FFFFFF" stroke="#C9D2FF"/><text x="360" y="152" text-anchor="middle">Then: evidence, a peer test, your version and your signature</text>
-      <rect x="18" y="178" width="684" height="36" rx="18" fill="#FFFFFF" stroke="#FBB034" stroke-width="2"/><text x="360" y="201" text-anchor="middle" font-weight="700">Write kinds of data, never real data.</text>
-    </g>
-  </svg>
 </section>
 
 <!-- 2 -->
 <section class="slide" id="s2">
-  <h2>What you will do</h2>
-  <p class="sub">A rulebook is a short set of rules that you wrote, that you can explain, and that you will keep. This page is the privacy part. It takes about 15 minutes.</p>
+  <div class="h"><span class="badge blue"><svg class="ic"><use href="#i-book"/></svg></span><h2>What you will do</h2></div>
+  <p class="sub">Your own rules that you can explain and keep. About 15 minutes.</p>
   <ol class="steps4">
-    <li><b>Page 5</b><span>Name the rule of your own setting. It controls what is allowed.</span></li>
-    <li><b>Page 6</b><span>Write what you will never type into an AI tool.</span></li>
-    <li><b>Page 7</b><span>Write how you will mask a file before you use it.</span></li>
-    <li><b>Page 8</b><span>Write how you will say that AI helped.</span></li>
-    <li><b>Page 9</b><span>Write when you will stop, and whom you will tell.</span></li>
-    <li><b>Pages 10 and 11</b><span>Add your evidence and a peer test. Add a version and sign.</span></li>
+    <li><b>Page 5</b><span>Name your setting's rule.</span></li>
+    <li><b>Page 6</b><span>What you never type.</span></li>
+    <li><b>Page 7</b><span>How you mask a file.</span></li>
+    <li><b>Page 8</b><span>How you say AI helped.</span></li>
+    <li><b>Page 9</b><span>When you stop, whom you tell.</span></li>
+    <li><b>Pages 10 and 11</b><span>Evidence, peer test, sign.</span></li>
   </ol>
   <h3>Three kinds of lines</h3>
+  <div class="callout task"><svg class="ic"><use href="#i-clip"/></svg><p><strong>Your task:</strong> flip all three cards. Each names one kind of line.</p></div>
   <div class="ev3">
-    <div class="card"><span class="label">Evidence</span><p style="margin:0">What you did or saw. For example, the rule you read.</p></div>
-    <div class="card"><span class="label">My decision</span><p style="margin:0">What you choose. Written in your own words.</p></div>
-    <div class="card"><span class="label">Future action</span><p style="margin:0">What you will improve next.</p></div>
+    <button type="button" class="card flip" aria-pressed="false"><span class="face front"><svg class="ic"><use href="#i-eye"/></svg><b class="label">Evidence</b><small>Tap to flip</small></span><span class="face backf">What you did or saw. For example, the rule you read.</span></button>
+    <button type="button" class="card flip" aria-pressed="false"><span class="face front"><svg class="ic"><use href="#i-pen"/></svg><b class="label">My decision</b><small>Tap to flip</small></span><span class="face backf">What you choose. In your own words.</span></button>
+    <button type="button" class="card flip" aria-pressed="false"><span class="face front"><svg class="ic"><use href="#i-bulb"/></svg><b class="label">Future action</b><small>Tap to flip</small></span><span class="face backf">What you will improve next.</span></button>
   </div>
-  <div class="warn"><p><strong>All five fields must be complete.</strong> A strong field does not make up for a missing one. If the rule of your setting does not allow AI for a task, your rulebook says so.</p></div>
+  <p class="gatemsg" id="lk-s2" role="status"></p>
+  <div class="callout warn"><svg class="ic"><use href="#i-alert"/></svg><p><strong>All five fields must be complete.</strong> A strong field does not make up for a missing one. If your setting's rule bans AI for a task, your rulebook says so.</p></div>
+  <div class="callout tip"><svg class="ic"><use href="#i-bulb"/></svg><p><strong>Draft for review.</strong> This page is in English only. The brief asks for English and Gujarati. The examples are made up. Your work is not saved, so print or copy it before you close.</p></div>
 </section>
 
 <!-- 3 -->
 <section class="slide" id="s3" data-gate="start">
-  <h2>Before you start</h2>
-  <p class="sub">Choose your lane. Only the examples change. The rules you write are yours.</p>
+  <div class="h"><span class="badge green"><svg class="ic"><use href="#i-shield"/></svg></span><h2>Before you start</h2></div>
+  <div class="callout task"><svg class="ic"><use href="#i-clip"/></svg><p><strong>Your task:</strong> pick your lane and tick the box. Only the examples change.</p></div>
   <div class="lane" id="laneBox" role="group" aria-label="Choose your lane">
     <button type="button" data-lane="iti" aria-pressed="true"><b>ITI trade</b><span>Job cards, customers and workshop notes.</span></button>
     <button type="button" data-lane="he" aria-pressed="false"><b>First-year higher education</b><span>Surveys, project notes and campus messages.</span></button>
   </div>
   <h3>Safe use</h3>
   <label class="cb static"><input type="checkbox" id="consent"><span>I will write kinds of data, never real data. I will not type a name, number, password, bank detail, health detail or any real record on this page.</span></label>
-  <div class="warn"><p><strong>If the stakes are high, stop and ask a qualified or authorised person.</strong> This page does not give medical, legal, money, electrical or structural advice.</p></div>
+  <div class="callout warn"><svg class="ic"><use href="#i-alert"/></svg><p><strong>High stakes? Stop and ask a qualified or authorised person.</strong> This page gives no medical, legal, money, electrical or structural advice.</p></div>
   <p class="gatemsg" id="gate3" role="status"></p>
 </section>
 
 <!-- 4 -->
 <section class="slide" id="s4">
-  <h2>A worked example</h2>
-  <p class="sub">This is a made-up section. It is here to show you the shape. Do not copy it. Write your own.</p>
+  <div class="h"><span class="badge amber"><svg class="ic"><use href="#i-eye"/></svg></span><h2>A worked example</h2></div>
+  <div class="callout task"><svg class="ic"><use href="#i-clip"/></svg><p><strong>Your task:</strong> open both tabs. They are made up, so write your own.</p></div>
   <div class="tabs" role="tablist" aria-label="Worked example" data-tabs="wx">
-    <button class="tab" role="tab" aria-selected="true">ITI trade</button>
-    <button class="tab" role="tab" aria-selected="false">Higher education</button>
+    <button type="button" class="tab" role="tab" aria-selected="true">ITI trade</button>
+    <button type="button" class="tab t-green" role="tab" aria-selected="false">Higher education</button>
   </div>
   <div class="card panel on" data-group="wx">
     <span class="kind">Example, not yours</span>
     <dl class="rows">
-      <dt>1. Host rule</dt><dd>Workshop AI rule (made up), version 2. Read on the notice board. AI is allowed for some tasks.</dd>
-      <dt>2. Never type</dt><dd>I will never type a customer name, phone number, payment slip, sick note, job card or price list into an AI tool. It could harm the person who trusted us. Photos and screenshots count too.</dd>
-      <dt>3. Mask</dt><dd>Before I use a job card with the approved tool, I replace the details with Person A. I export a new copy. I open the copy and check the file properties. Then I check the rule again.</dd>
-      <dt>4. Disclose</dt><dd>In the job card note: AI helped me draft a message. I gave it a made-up job type. I changed two lines and checked the steps in the manual. I am responsible for the final work.</dd>
-      <dt>5. Stop and tell</dt><dd>I stop when the rule is unclear, or I typed something real by mistake. I tell my workshop supervisor, or the institute IT contact.</dd>
+      <dt>1. Host rule</dt><dd>Workshop AI rule (made up), version 2. Notice board. Some tasks only.</dd>
+      <dt>2. Never type</dt><dd>Customer name, phone, payment slip, sick note, job card, price list. Photos count too.</dd>
+      <dt>3. Mask</dt><dd>Replace with Person A. Export a copy. Check properties. Check the rule.</dd>
+      <dt>4. Disclose</dt><dd>Job card note: AI drafted a message from a made-up job type. I changed two lines, checked the manual. I am responsible.</dd>
+      <dt>5. Stop and tell</dt><dd>Unclear rule or real data typed. Tell the workshop supervisor or institute IT contact.</dd>
     </dl>
   </div>
   <div class="card panel" data-group="wx">
     <span class="kind">Example, not yours</span>
     <dl class="rows">
-      <dt>1. Host rule</dt><dd>College project AI rule (made up), version 1. Read on the college portal. AI is allowed for some tasks.</dd>
-      <dt>2. Never type</dt><dd>I will never type a student name, roll number, fee receipt, medical leave note, marks sheet or unpublished result into an AI tool. It could expose a classmate. Screenshots count too.</dd>
-      <dt>3. Mask</dt><dd>Before I use survey notes with the approved tool, I replace names with Student A. I export a new copy. I open the copy and check comments and hidden sheets. Then I check the rule again.</dd>
-      <dt>4. Disclose</dt><dd>In the "AI use" box: AI helped me group my notes. I gave it notes with no names. I changed three groups and checked them against my notes. I am responsible for the final work.</dd>
-      <dt>5. Stop and tell</dt><dd>I stop when the rule is silent on my task, or I typed something real by mistake. I tell my project guide, or the college IT contact.</dd>
+      <dt>1. Host rule</dt><dd>College project AI rule (made up), version 1. College portal. Some tasks only.</dd>
+      <dt>2. Never type</dt><dd>Student name, roll number, fee receipt, medical note, marks sheet, unpublished result. Screenshots count too.</dd>
+      <dt>3. Mask</dt><dd>Replace with Student A. Export a copy. Check comments and hidden sheets. Check the rule.</dd>
+      <dt>4. Disclose</dt><dd>"AI use" box: AI grouped my notes, with no names. I changed three groups and checked them. I am responsible.</dd>
+      <dt>5. Stop and tell</dt><dd>Silent rule or real data typed. Tell the project guide or college IT contact.</dd>
     </dl>
   </div>
-  <p class="muted">Notice what the example does not contain: no name, no number and no real record.</p>
+  <p class="gatemsg" id="lk-s4" role="status"></p>
+  <div class="callout tip"><svg class="ic"><use href="#i-bulb"/></svg><p>Notice: no name, no number, no real record.</p></div>
 </section>
 
 <!-- 5 -->
-<section class="slide" id="s5" data-gate="f1">
+<section class="slide field" id="s5" data-gate="f1">
   <p class="kicker">Field 1 of 5 · Evidence</p>
-  <h2>Which rule controls?</h2>
-  <p class="sub">Your school, college, workshop or employer decides whether AI is allowed, and how to declare it. Find that rule. Name it here.</p>
+  <div class="h"><span class="badge blue"><svg class="ic"><use href="#i-scale"/></svg></span><h2>Which rule controls?</h2></div>
+  <div class="callout task"><svg class="ic"><use href="#i-clip"/></svg><p><strong>Your task:</strong> name the real rule of your school, college, workshop or employer. You are given tap choices.</p></div>
+  <div class="page" aria-live="polite"><span class="stamp">Field 1 done</span><p class="pg-h">My rule page</p><div class="pg"></div></div>
   <div class="fld">
     <label class="fl" for="hr_name">Name of the rule</label>
     <input type="text" id="hr_name" autocomplete="off" placeholder="Example: Workshop AI rule" maxlength="80">
@@ -122,52 +158,56 @@
     <label class="fl" for="hr_say">What the rule says, in my own words</label>
     <textarea id="hr_say" rows="3" placeholder="The rule says that I may ... and that I must ..."></textarea>
   </div>
-  <div class="ex"><span class="tagx">EXAMPLE, NOT YOURS</span><p>Rule: Workshop AI rule. Where: notice board. Version: 2. Allowed: only for some tasks. In my words: I may use the Institute tool to draft messages. I must not put customer details in it.</p></div>
-  <div class="warn"><p>If you cannot find the rule, or you are not sure, that is a fine answer. It means you must ask before you use AI. Field 5 will ask you to write that down.</p></div>
+  <details class="ex"><summary>See an example (not yours)</summary><p>Rule: Workshop AI rule. Where: notice board. Version: 2. Allowed: only for some tasks. In my words: I may use the Institute tool to draft messages. I must not put customer details in it.</p></details>
+  <div class="callout warn"><svg class="ic"><use href="#i-alert"/></svg><p>Cannot find it, or not sure? That is a fine answer. Ask before you use AI.</p></div>
   <p class="gatemsg" id="gate5" role="status"></p>
 </section>
 
 <!-- 6 -->
-<section class="slide" id="s6" data-gate="f2">
+<section class="slide field" id="s6" data-gate="f2">
   <p class="kicker">Field 2 of 5 · My decision</p>
-  <h2>What I will never type</h2>
-  <p class="sub">Tick each kind of data that you will never type into an AI tool. Then write the rule in your own words.</p>
+  <div class="h"><span class="badge red"><svg class="ic"><use href="#i-never"/></svg></span><h2>What I will never type</h2></div>
+  <div class="callout task"><svg class="ic"><use href="#i-clip"/></svg><p><strong>Your task:</strong> tick all five kinds and the photo line, then pick your rule.</p></div>
+  <div class="page" aria-live="polite"><span class="stamp">Field 2 done</span><p class="pg-h">My rule page</p><div class="pg"></div></div>
   <div id="kinds"></div>
-  <label class="cb static"><input type="checkbox" id="k_shots"><span>Photos, screenshots and voice notes count too. They can show names and numbers without being typed.</span></label>
+  <label class="cb static"><input type="checkbox" id="k_shots"><span><b>Photos, screenshots and voice notes count too.</b> <span class="kh">They can show names and numbers.</span></span></label>
   <div class="fld">
     <label class="fl" for="nv_own">My rule, in my own words</label>
     <textarea id="nv_own" rows="4" placeholder="I will never type ... because ..."></textarea>
   </div>
-  <div class="ex"><span class="tagx">EXAMPLE, NOT YOURS</span><p id="nvEx"></p></div>
+  <details class="ex"><summary>See an example (not yours)</summary><p id="nvEx"></p></details>
   <p class="gatemsg" id="gate6" role="status"></p>
 </section>
 
 <!-- 7 -->
-<section class="slide" id="s7" data-gate="f3">
+<section class="slide field" id="s7" data-gate="f3">
   <p class="kicker">Field 3 of 5 · My decision</p>
-  <h2>How I will mask a file</h2>
-  <p class="sub">Masking means removing or replacing the private details before you use a file. Hiding text with a black box is not enough, because the text can stay inside the file.</p>
+  <div class="h"><span class="badge amber"><svg class="ic"><use href="#i-mask"/></svg></span><h2>How I will mask a file</h2></div>
+  <div class="callout task"><svg class="ic"><use href="#i-clip"/></svg><p><strong>Your task:</strong> tick five habits, pick your rule, and finish one line.</p></div>
+  <div class="callout warn"><svg class="ic"><use href="#i-alert"/></svg><p>A black box is not enough. The text can stay inside the file.</p></div>
+  <div class="page" aria-live="polite"><span class="stamp">Field 3 done</span><p class="pg-h">My rule page</p><div class="pg"></div></div>
   <h3>I will always</h3>
-  <label class="cb static"><input type="checkbox" class="mk7"><span>Remove or replace the details themselves, not just cover them.</span></label>
-  <label class="cb static"><input type="checkbox" class="mk7"><span>Keep what the task needs, so the file still makes sense.</span></label>
-  <label class="cb static"><input type="checkbox" class="mk7"><span>Export a fresh copy and work only on the copy.</span></label>
-  <label class="cb static"><input type="checkbox" class="mk7"><span>Open the copy and check it, including comments, file properties and hidden sheets.</span></label>
-  <label class="cb static"><input type="checkbox" class="mk7"><span>Check the host rule before I use any tool.</span></label>
+  <label class="cb static"><input type="checkbox" class="mk7"><span>Remove or replace the details, not just cover them.</span></label>
+  <label class="cb static"><input type="checkbox" class="mk7"><span>Keep what the task needs.</span></label>
+  <label class="cb static"><input type="checkbox" class="mk7"><span>Export a fresh copy and work only on it.</span></label>
+  <label class="cb static"><input type="checkbox" class="mk7"><span>Check the copy: comments, properties, hidden sheets.</span></label>
+  <label class="cb static"><input type="checkbox" class="mk7"><span>Check the host rule before any tool.</span></label>
   <div class="fld">
     <label class="fl" for="mk_own">My masking rule, in my own words</label>
     <textarea id="mk_own" rows="4" placeholder="Before I use a file with an AI tool, I ..."></textarea>
     <label class="fl" for="mk_limit">Masking cannot ...</label>
     <select id="mk_limit"><option value="">Choose one</option><option>make any file safe for any tool</option><option>give me permission to use a tool that the rule does not allow</option><option>replace the need to check the copy</option><option>be done twice</option></select>
   </div>
-  <div class="ex"><span class="tagx">EXAMPLE, NOT YOURS</span><p>Before I use a job card with the approved tool, I replace the details with Person A. I export a new copy. I open the copy and check the file properties. Then I check the rule again.</p></div>
+  <details class="ex"><summary>See an example (not yours)</summary><p>Before I use a job card with the approved tool, I replace the details with Person A. I export a new copy. I open the copy and check the file properties. Then I check the rule again.</p></details>
   <p class="gatemsg" id="gate7" role="status"></p>
 </section>
 
 <!-- 8 -->
-<section class="slide" id="s8" data-gate="f4">
+<section class="slide field" id="s8" data-gate="f4">
   <p class="kicker">Field 4 of 5 · My decision</p>
-  <h2>How I will say that AI helped</h2>
-  <p class="sub">A disclosure has four parts. "I used AI" alone is not enough. The host rule tells you where to write it.</p>
+  <div class="h"><span class="badge green"><svg class="ic"><use href="#i-speak"/></svg></span><h2>How I will say that AI helped</h2></div>
+  <div class="callout task"><svg class="ic"><use href="#i-clip"/></svg><p><strong>Your task:</strong> build a four-part disclosure. "I used AI" alone is not enough.</p></div>
+  <div class="page" aria-live="polite"><span class="stamp">Field 4 done</span><p class="pg-h">My rule page</p><div class="pg"></div></div>
   <div class="fld">
     <label class="fl" for="ds_where">Where I will write it</label>
     <select id="ds_where"><option value="">Choose one</option><option>In the job card note</option><option>In the "AI use" box on the form</option><option>On the cover page of my work</option><option>In a message to my instructor or supervisor</option><option>The rule does not say, so I will ask</option></select>
@@ -182,15 +222,16 @@
     <label class="fl" for="ds_ban">If the rule does not allow AI for a task, I will</label>
     <select id="ds_ban"><option value="">Choose one</option><option>use it and declare it</option><option>not use it, and ask if I am unsure</option><option>mask the file and then use it</option><option>use another tool</option></select>
   </div>
-  <div class="ex"><span class="tagx">EXAMPLE, NOT YOURS</span><p>AI helped me draft a message. I gave it a made-up job type. I changed two lines and checked the steps in the manual. I am responsible for the final work.</p></div>
+  <details class="ex"><summary>See an example (not yours)</summary><p>AI helped me draft a message. I gave it a made-up job type. I changed two lines and checked the steps in the manual. I am responsible for the final work.</p></details>
   <p class="gatemsg" id="gate8" role="status"></p>
 </section>
 
 <!-- 9 -->
-<section class="slide" id="s9" data-gate="f5">
+<section class="slide field" id="s9" data-gate="f5">
   <p class="kicker">Field 5 of 5 · My decision</p>
-  <h2>When I stop, and whom I tell</h2>
-  <p class="sub">Tick at least four moments when you will stop and ask. Two are fixed. Then name two people by their role.</p>
+  <div class="h"><span class="badge red"><svg class="ic"><use href="#i-hand"/></svg></span><h2>When I stop, and whom I tell</h2></div>
+  <div class="callout task"><svg class="ic"><use href="#i-clip"/></svg><p><strong>Your task:</strong> choose at least four stop moments (two are fixed). Name two people by role.</p></div>
+  <div class="page" aria-live="polite"><span class="stamp">Field 5 done</span><p class="pg-h">My rule page</p><div class="pg"></div></div>
   <div id="stops"></div>
   <div class="fld">
     <div class="two">
@@ -199,20 +240,20 @@
       <div><label class="fl" for="w2r">Person 2: role</label><input type="text" id="w2r" autocomplete="off" placeholder="Example: institute IT contact" maxlength="60"></div>
       <div><label class="fl" for="w2w">Where to find them</label><input type="text" id="w2w" autocomplete="off" placeholder="Example: help desk" maxlength="60"></div>
     </div>
-    <p class="muted" style="margin:.6rem 0 0">Write a role and a place. You do not need a name, phone number or email.</p>
+    <p class="muted small">A role and a place. No name, phone number or email.</p>
   </div>
-  <div class="ex"><span class="tagx">EXAMPLE, NOT YOURS</span><p>Person 1: workshop supervisor, workshop office. Person 2: institute IT contact, help desk.</p></div>
+  <details class="ex"><summary>See an example (not yours)</summary><p>Person 1: workshop supervisor, workshop office. Person 2: institute IT contact, help desk.</p></details>
   <p class="gatemsg" id="gate9" role="status"></p>
 </section>
 
 <!-- 10 -->
 <section class="slide" id="s10" data-gate="ev">
   <p class="kicker">Evidence</p>
-  <h2>Your evidence and a peer test</h2>
-  <p class="sub">Show what you did. Do not attach the original file. Write about it in kinds.</p>
+  <div class="h"><span class="badge blue"><svg class="ic"><use href="#i-clip"/></svg></span><h2>Your evidence and a peer test</h2></div>
+  <div class="callout task"><svg class="ic"><use href="#i-clip"/></svg><p><strong>Your task:</strong> tap what you masked, then let a peer challenge one rule. Never attach the original file.</p></div>
   <h3>A. The masking lab</h3>
   <div class="fld">
-    <label class="cb static" style="margin-top:0"><input type="checkbox" id="ev_lab"><span>I completed the masking lab, "Mask, Submit, Disclose".</span></label>
+    <label class="cb static"><input type="checkbox" id="ev_lab"><span>I completed the masking lab, "Mask, Submit, Disclose".</span></label>
     <label class="fl" for="ev_what">What I masked, in kinds</label>
     <input type="text" id="ev_what" autocomplete="off" placeholder="Example: a name, a phone number and a hidden comment" maxlength="140">
     <label class="fl" for="ev_learn">What I learned, in one line</label>
@@ -231,15 +272,15 @@
     <textarea id="pr_c" rows="2" placeholder="I changed ... or I kept it because ..."></textarea>
     <label class="cb static"><input type="checkbox" id="pr_ok"><span>My peer read my rules and asked me the question above.</span></label>
   </div>
-  <div class="ex"><span class="tagx">EXAMPLE, NOT YOURS</span><p>Masked: a name, a phone number and a hidden comment. Learned: a black box does not remove the text. Peer asked: does a screenshot count? I said yes, because it can show a name. I added screenshots to my rule.</p></div>
+  <details class="ex"><summary>See an example (not yours)</summary><p>Masked: a name, a phone number and a hidden comment. Learned: a black box does not remove the text. Peer asked: does a screenshot count? I said yes, because it can show a name. I added screenshots to my rule.</p></details>
   <p class="gatemsg" id="gate10" role="status"></p>
 </section>
 
 <!-- 11 -->
 <section class="slide" id="s11" data-gate="sign">
   <p class="kicker">Version and signature</p>
-  <h2>Sign and name your section</h2>
-  <p class="sub">Your Rulebook continues in later courses. This is the first version. Later courses add to it. They do not remove it.</p>
+  <div class="h"><span class="badge amber"><svg class="ic"><use href="#i-pen"/></svg></span><h2>Sign and name your section</h2></div>
+  <div class="callout task"><svg class="ic"><use href="#i-clip"/></svg><p><strong>Your task:</strong> date it, initial it and tick the three lines. Later courses add to it.</p></div>
   <div class="fld">
     <label class="fl" for="vr">Version</label>
     <select id="vr"><option>MC3 version 1</option><option>MC3 version 2</option><option>MC3 version 3</option></select>
@@ -256,17 +297,17 @@
   <label class="cb static"><input type="checkbox" class="dc"><span>I can explain each rule to a peer. I am responsible for following them.</span></label>
   <h3>File name for your portfolio</h3>
   <p class="fname" id="fname" aria-live="polite">Rulebook_MC3-S03_v1_(initials)_(date)</p>
-  <p class="muted">Keep the same name pattern in later courses. Change only the version. Never overwrite an old version.</p>
+  <p class="muted small">Change only the version later. Never overwrite an old one.</p>
   <p class="gatemsg" id="gate11" role="status"></p>
 </section>
 
 <!-- 12 -->
 <section class="slide ev" id="sEvidence">
   <p class="printhead">Swift AI Academy · AAI-E-MC3-S03-RULE01 · Rulebook Section: Privacy, Disclosure and Ethics · PC 5.1 to 5.5</p>
-  <h2>Your Rulebook section</h2>
-  <p class="sub noprint">All five fields are complete. Print this page or copy it as text. Your work is not saved.</p>
+  <div class="h"><span class="badge green"><svg class="ic"><use href="#i-book"/></svg></span><h2>Your Rulebook section</h2></div>
+  <div class="callout tip noprint"><svg class="ic"><use href="#i-bulb"/></svg><p>All five fields are complete. Print or copy it. Your work is not saved.</p></div>
   <div id="resBox"></div>
-  <div class="noprint" style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+  <div class="actions noprint">
     <button type="button" class="btn primary" id="printBtn">Print the section</button>
     <button type="button" class="btn light" id="copyBtn">Copy as text</button>
   </div>
@@ -275,26 +316,28 @@
 
 <!-- 13 -->
 <section class="slide" id="s13" data-last="1">
-  <h2>Keep it and deepen it</h2>
-  <p class="sub">A rulebook is useful only if you keep it and use it.</p>
+  <div class="h"><span class="badge blue"><svg class="ic"><use href="#i-bulb"/></svg></span><h2>Keep it and deepen it</h2></div>
+  <p class="sub">A rulebook helps only if you keep it and use it.</p>
   <ol class="recap">
-    <li>Check the host rule first. It decides whether AI is allowed, and how to declare it.</li>
-    <li>Never type personal, money, health, customer or confidential data. Photos and screenshots count.</li>
-    <li>Masking removes the details. It does not give permission.</li>
-    <li>A disclosure has four parts. Disclosure does not make a banned use allowed.</li>
-    <li>When you are not sure, stop and ask the person you named.</li>
+    <li>Check the host rule first.</li>
+    <li>Never type personal, money, health, customer or confidential data. Photos count.</li>
+    <li>Masking removes details. It does not give permission.</li>
+    <li>Four-part disclosure. It never makes a banned use allowed.</li>
+    <li>Not sure? Stop and ask the person you named.</li>
   </ol>
-  <div class="card" style="margin-top:1rem"><span class="label">Next</span><p style="margin:0">Later courses will ask you to add to this section. Keep your first version. Add evidence. Do not remove it.</p></div>
-  <p class="srcnote">All examples on this page are made up. No real learner, customer, employer or institution is described.<br>
+  <div class="callout tip"><svg class="ic"><use href="#i-bulb"/></svg><p><strong>Next:</strong> later courses add to this section. Keep your first version.</p></div>
+  <details class="srcnote"><summary>Sources and codes</summary><p>All examples on this page are made up. No real learner, customer, employer or institution is described.<br>
     Schema code: AAI-E-MC3-S03-RULE01. Section 3.3 Privacy, Disclosure and Ethics.<br>
-    Mapped criteria: PC 5.1 to 5.5. Non-compensatory: Element 5. Language: English.</p>
+    Mapped criteria: PC 5.1 to 5.5. Non-compensatory: Element 5. Language: English.</p></details>
 </section>
 
 </main>
+<button type="button" class="why" id="why" hidden></button>
+<div class="confetti" id="confetti" aria-hidden="true"></div>
 <nav class="nav" aria-label="Page navigation">
-  <button class="btn" id="back">Back</button>
+  <button type="button" class="btn glass" id="back">Back</button>
   <span class="pos" id="pos" aria-live="polite"></span>
-  <button class="btn primary" id="next">Next</button>
+  <button type="button" class="btn primary" id="next">Next</button>
 </nav>
 <script src="script.js"></script>
 </body>
